@@ -24,7 +24,7 @@ class Page1 extends StatelessWidget {
                       0xFF5F5CE8,
                     ), // Placeholder background color
                     child: Text(
-                      'P',
+                      'PCP',
                       style: TextStyle(
                         color: Colors.white,
                         fontWeight: FontWeight.bold,

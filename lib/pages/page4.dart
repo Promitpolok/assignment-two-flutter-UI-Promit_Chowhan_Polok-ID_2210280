@@ -7,7 +7,7 @@ class Page4 extends StatelessWidget {
   static const String studentId = "2210280";
   static const String studentEmail = "2210280@iub.edu.bd";
   static const String studentBio =
-      "I love to design, but not coding (LOL!). I'm passionate about photography, especially clicking nature shots. I love playing my Guitar whenever my heart feels like it. My favorite song is 'CO2' by Prateek Kuhad, which I'm currently learning to play!😂";
+      "I am a Final Year Student at IUB. I love to design, but not coding (LOL!). I'm passionate about photography, especially clicking nature shots. I love playing my Guitar whenever my heart feels like it. My favorite song is 'CO2' by Prateek Kuhad, which I'm currently learning to play!😂";
 
   @override
   Widget build(BuildContext context) {
@@ -25,7 +25,7 @@ class Page4 extends StatelessWidget {
                   const CircleAvatar(
                     backgroundColor: Color(0xFF5F5CE8),
                     child: Text(
-                      'P',
+                      'PCP',
                       style: TextStyle(
                         color: Colors.white,
                         fontWeight: FontWeight.bold,
@@ -103,13 +103,11 @@ class Page4 extends StatelessWidget {
             ),
           ),
 
-          // --- Profile Info Fields ---
           _ProfileInfoField(label: 'Name', value: studentName),
           _ProfileInfoField(label: 'Student ID', value: studentId),
           _ProfileInfoField(label: 'Email', value: studentEmail),
           const SizedBox(height: 20),
 
-          // --- Bio / Story ---
           Text(
             'Bio / Story',
             style: Theme.of(

@@ -58,7 +58,7 @@ class Page2 extends StatelessWidget {
                   const CircleAvatar(
                     backgroundColor: Color(0xFF5F5CE8),
                     child: Text(
-                      'P',
+                      'PCP',
                       style: TextStyle(
                         color: Colors.white,
                         fontWeight: FontWeight.bold,

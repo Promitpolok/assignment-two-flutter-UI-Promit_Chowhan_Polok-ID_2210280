@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'pages/page1.dart';
 import 'pages/page2.dart';
+import 'pages/page3.dart';
 import 'pages/page4.dart';
 
 void main() {
@@ -51,11 +52,7 @@ class _MainScreenState extends State<MainScreen> {
   int _currentIndex = 0;
   final PageController _pageController = PageController();
 
-  final List<Widget> _pages = const [
-    Page1(), // Home (Index 0)
-    Page2(), // Reports (Index 1)
-    Page4(), // Profile (Index 2)
-  ];
+  final List<Widget> _pages = const [Page1(), Page2(), Page3(), Page4()];
 
   void _onItemTapped(int index) {
     setState(() {
@@ -97,9 +94,14 @@ class _MainScreenState extends State<MainScreen> {
             label: 'Home',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.show_chart_outlined),
-            activeIcon: Icon(Icons.show_chart),
+            icon: Icon(Icons.bar_chart_outlined),
+            activeIcon: Icon(Icons.bar_chart),
             label: 'Reports',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.credit_card_outlined),
+            activeIcon: Icon(Icons.credit_card),
+            label: 'Cards',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person_outline),
